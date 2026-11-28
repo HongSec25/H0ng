@@ -26,7 +26,7 @@
 
 ###
 
-<p align="left">Hello, I'm Hong <br><br>🚀 About Me<br>🎓 Cybersecurity Student<br>🦠 Learning Malware Analysis & Reverse Engineering<br>🛡️ Interested in Red Team, Blue Team & SOC Operations<br>🚩 Active in CTF Challenges<br>🌱 Continuously improving security and programming skills</p>
+<p align="left">Hello, I'm Hong <br><br>🚀 About Me<br>🎓 Information Technology Engineering Student<br>🦠 Learning Offensive Security & Malware Analysis<br>🛡️ Interested in Red Team, Blue Team & SOC Operations<br>🚩 Active in CTF Challenges<br>🌱 Continuously improving security and programming skills</p>
 
 ###
 
@@ -62,8 +62,6 @@
   <img src="https://skillicons.dev/icons?i=postman" height="40" alt="postman logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
 </div>
 
 ###
